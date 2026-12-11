@@ -1,7 +1,7 @@
 # Fall 2026 房源汇总 — USC / K-town / DTLA / SGV / Rosemead
 
 **搜索日期：2026-04-25　　目标入住：~2026-08-20（Fall 2026）**
-**最后更新：2026-07-06　今日新增 0 条**
+**最后更新：2026-12-11　今日新增 0 条**
 **单元类型：studio / 1B1B　　申请人：无 SSN（关键过滤条件）**
 **通勤要求：USC校车（Tram/ICS/Lyft）+ LA Metro/Bus 两小时内可达 USC**
 
@@ -196,6 +196,10 @@ USC 周边大量"专门做学生"的品牌（Tripalink/Mosaic/Stuho/First Choice
 
 - [2026-06-27] [Semi-Remodeled 1BD/1BA + Garage — West Adams — 问价](https://losangeles.craigslist.org/wst/apa/d/los-angeles-semi-remodeled-bedroom-bath/7943167801.html) — 1BD/1BA / ⚠️ 问起租日期 + 具体价格 / 来源: WebSearch/Craigslist-wst / West Adams（USC 步行约 15–20 min）；半翻新，附带独立车库（garage）；帖 ID 7943167801 为今日检索最高 CL ID，高于所有已追踪帖，推测发布于 2026-06-25 ~ 06-27；WebFetch 403 无法核实价格及具体地址；非黑名单；⚠️ 不计入今日新增（无法核实发布日期）
 
+### 自动监控新增（2026-12-11）
+
+- [2026-12-11] [1166 W 29th St — Studio $1,339](https://www.rentler.com/places-for-rent/ca/los-angeles/1166-w-29th-st/12207547) — Studio / 标注起租 2026-08-10（2026-2027 学年 accepting applications）/ 来源: WebSearch/Rentler / University Park（步行可达 USC + USC Village）；价格明显低于周边 studio 均价；非黑名单；⚠️ 问起租日期（标注起租日已过，需确认当前是否仍可租 + 无 SSN 押金政策）；本日 WebFetch 被网络策略屏蔽无法核实发布日期；不计入今日新增
+
 ---
 
 ## 2. Koreatown（次首选 — 距 USC E Line 约 25 min）
@@ -305,6 +309,10 @@ USC 周边大量"专门做学生"的品牌（Tripalink/Mosaic/Stuho/First Choice
 - [2026-05-25] [The Abbey Apts — Gorgeous Studio — W/D in Unit + Rooftop BBQ — 问价](https://losangeles.craigslist.org/lac/apa/d/los-angeles-the-abbey-apts-gorgeous/7825728419.html) — Studio / ⚠️ 问起租日期 / 来源: WebSearch/Craigslist-lac / K-town；W/D in unit，屋顶 BBQ + 火坑；现代设计；WebFetch 403 无法核实价格及发布日期；⚠️ 帖 ID 较低，可能为较早发布；非黑名单；不计入今日新增
 - [2026-05-25] [Studio for rent in Koreatown near USC — $2,300/mo](https://www.facebook.com/groups/3624772284409021/posts/4190265851192992/) — Studio / ⚠️ 问起租日期 / 来源: WebSearch/Facebook / K-town；个人/房东直发 Facebook 群，$2,300/月；Facebook 403 无法核实发布日期；非黑名单；不计入今日新增
 
+### 自动监控新增（2026-12-11）
+
+- [2026-12-11] [933 S Hobart Blvd Unit 1/4 — Studio $1,600](https://www.apartments.com/933-s-hobart-blvd-los-angeles-ca-unit-1-4/pwfk80s) — Studio / 搜索摘要显示 available now / 来源: WebSearch/Apartments.com / K-town 核心（近 Olympic/Hobart，Metro 公交 → USC 约 35–45 min）；**押金 $1,750 ≈ 1.1x 月租**（低于无 SSN 常见 2x，友好信号）；非黑名单；⚠️ 问起租日期 + 确认当前在租；本日 WebFetch 被网络策略屏蔽无法核实发布日期；不计入今日新增
+
 ---
 
 ## 3. DTLA（次首选 — E Line 直达 USC ~15 min）
@@ -386,6 +394,10 @@ USC 周边大量"专门做学生"的品牌（Tripalink/Mosaic/Stuho/First Choice
 ### 自动监控新增（2026-05-05）
 
 - [2026-05-05] [The Jade — Studio $1,750+](https://www.apartments.com/the-jade-san-gabriel-ca/pkdzqev/) — Studio 380 sq ft / 1BR 520 sq ft / ⚠️ 问起租日期（Fall 2026 未确认）/ 来源: WebSearch / 地址 6343-6359 Rosemead Blvd, San Gabriel CA 91775（SGV/San Gabriel，Metro 76/70 → Union Station → USC 约 80–90 min）；全新 128-unit 社区；含盐水泳池、健身房、co-working、in-unit W/D、EV 充电车位；宠物友好；非黑名单；⚠️ 无具体发布日期及 Fall 2026 确认，不计今日新增，建议直接联系 leasing 问 Aug 2026 起租 + 无 SSN 押金政策 — [WestsideRentals](https://www.westsiderentals.com/san-gabriel-ca/the-jade-pkdzqev) · [Zumper](https://www.zumper.com/apartment-buildings/p558159/jade-court-east-san-gabriel-ca)
+
+### 自动监控新增（2026-12-11）
+
+- [2026-12-11] [400 N Chapel Ave, Alhambra — 1B1B $2,270–2,280](https://losangeles.craigslist.org/sgv/apa/d/alhambra-package-locker-system-laundry/7881805809.html) — 1B1B ~700 sq ft / ⚠️ 问起租日期 / 来源: WebSearch/Craigslist-sgv / Alhambra（SGV 白名单；Metro 76 → USC 约 80–100 min）；电梯楼 + 庭院绿化 + 包裹柜 + 洗衣房 + 带顶车位；同楼另帖：[7878839161（$2,280）](https://losangeles.craigslist.org/sgv/apa/d/alhambra-courtyard-with-park-like/7878839161.html)；⚠️ 帖 ID（788x）低于 2026-06-27 已追踪最高 ID（7943x），可能为较早发布或 Google 缓存旧帖；本日 WebFetch 被网络策略屏蔽无法核实；非黑名单；不计入今日新增
 
 ---
 
